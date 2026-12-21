@@ -3,18 +3,19 @@ module github.com/docker-machine-driver-aliyunecs
 go 1.24.0
 
 require (
-	github.com/alibabacloud-go/darabonba-openapi/v2 v2.2.4
-	github.com/alibabacloud-go/ecs-20140526/v7 v7.9.1
+	github.com/alibabacloud-go/darabonba-openapi/v2 v2.2.7
+	github.com/alibabacloud-go/ecs-20140526/v7 v7.11.9
 	github.com/alibabacloud-go/slb-20140515/v4 v4.0.14
-	github.com/alibabacloud-go/tea v1.5.2
-	github.com/alibabacloud-go/tea-utils/v2 v2.0.9
-	github.com/alibabacloud-go/vpc-20160428/v7 v7.2.3
-	github.com/aliyun/credentials-go v1.4.12
+	github.com/alibabacloud-go/tea v1.5.4
+	github.com/alibabacloud-go/tea-utils/v2 v2.0.10
+	github.com/alibabacloud-go/vpc-20160428/v7 v7.6.0
+	github.com/aliyun/credentials-go v1.4.15
 	github.com/rancher/machine v0.15.0-rancher138
 )
 
 require (
 	github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c // indirect
+	github.com/alibabacloud-go/alibabacloud-gateway-pop v0.1.8 // indirect
 	github.com/alibabacloud-go/alibabacloud-gateway-spi v0.0.5 // indirect
 	github.com/alibabacloud-go/debug v1.0.1 // indirect
 	github.com/clbanning/mxj/v2 v2.7.0 // indirect
